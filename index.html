@@ -99,10 +99,12 @@
   .num input::-webkit-outer-spin-button,.num input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
   .num input[type=number]{-moz-appearance:textfield;appearance:textfield}
 
-  .switch{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer}
+  .switch{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;position:relative}
+  .switch > span:first-child{flex:1;min-width:0}
+  .switch > span:last-child{flex:none;display:block}
   .switch input{position:absolute;opacity:0;pointer-events:none}
   .track{
-    width:50px;height:30px;border-radius:999px;background:#d6dbd2;position:relative;flex:none;
+    display:block;width:50px;height:30px;border-radius:999px;background:#d6dbd2;position:relative;
     transition:background .15s ease;
   }
   .track::after{
